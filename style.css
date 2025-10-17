@@ -1,0 +1,46 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #F5F5F5;
+}
+.card{
+    width: 520px;
+    height: 495px;
+    background-color: white;
+    border: 1px solid rgba(0, 0, 0, 0.201);
+    border-radius: 16px;
+    box-shadow: 20px 20px 20px rgba(0, 0, 0, 0.285);
+}
+.close{
+    display: flex;
+    justify-content: end;
+    padding: 10px;
+}
+.image{
+    width: 446px;
+    height: 147px;
+    padding: 0px 30px 70px 30px;
+    position: relative;
+    top: -15px;
+}
+.content{
+    width: 333px;
+    height: 49px;
+    padding: 0px 30px 70px 90px;
+}
+.input{
+    width: 456px;
+    height: 48px;
+    padding: 0px 30px 70px 30px; 
+    position: relative;   
+    top: -40px;
+}
+.button{
+     width: 456px;
+    height: 48px;
+    padding: 0px 30px 70px 180px; 
+    position: relative;   
+    top: -80px;
+}
